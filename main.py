@@ -4,6 +4,10 @@
 Writes one witty text message (single line, <=160 characters) from an
 empty coffee mug begging its human for an afternoon refill.
 Stdlib only, deterministic.
+
+Finisher note: the mug does not ask for coffee, it negotiates --
+empty since standup, demoted to a ceramic paperweight with
+memories, and the alternative is a shared nap through the meeting.
 """
 
 import os

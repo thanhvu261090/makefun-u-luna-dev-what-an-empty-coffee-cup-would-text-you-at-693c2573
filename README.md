@@ -24,6 +24,12 @@ inside `$MAKEFUN_OUTPUT_DIR` (default `/output`), creating the
 directory if needed. Output is deterministic: every run produces the
 exact same single line.
 
+## Finisher note
+
+No pleading, just terms: refill the mug, or both parties nap
+through the meeting. The ceramic paperweight has memories, a
+deadline, and absolutely no coffee left to negotiate with.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
